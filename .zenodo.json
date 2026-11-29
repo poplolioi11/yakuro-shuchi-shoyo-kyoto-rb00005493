@@ -1,0 +1,39 @@
+{
+  "title": "《藥籠修治摘要》影像轉錄初錄",
+  "upload_type": "dataset",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Chu, Chen-Yu",
+      "orcid": "0009-0003-9738-6914"
+    }
+  ],
+  "description": "<p>京都大學富士川文庫藏製藥與方藥寫本，卷尾有 1810 年寫識。轉錄保留原書欄上標目、方名與有定位的細小註記。</p><p>A Japanese manuscript on preparation and use of medicines, with a copying note dated 1810 and image-linked transcription of the text and annotations.</p><p>京都大學富士川文庫藏和中寫本一冊，ヤ/62，卷尾 1810 年寫識。本版納入第 3–13 幅，共 11 幅，館方來源合計 14 幅。第 1–2、14 幅在本版範圍之外。</p><p>原答保留 730 個文字單位、260 筆疑讀與 27 筆缺口。本版排除館藏後加標記 4 個單位。 AI 初錄、人工未校。</p><p>京都大學說明原資料經確認保護期屆滿後才製作並公開影像。此版依館方所述日本來源條件（查核日 2026-11-29）發布該寫本的忠實文字轉錄。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。</p>",
+  "keywords": [
+    "藥籠修治摘要",
+    "古籍數位化",
+    "影像轉錄",
+    "diplomatic transcription",
+    "digital humanities",
+    "日本醫學史",
+    "藥物炮製",
+    "方劑史",
+    "日本寫本",
+    "history of Japanese medicine",
+    "history of pharmacy",
+    "medical manuscripts"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005493",
+      "scheme": "url",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/yakuro-shuchi-shoyo-kyoto-rb00005493/releases/tag/v0.1.0",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
+  ],
+  "license": "cc-by-4.0"
+}
