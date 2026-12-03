@@ -1,4 +1,4 @@
-# 《藥籠修治摘要》影像轉錄初錄
+# 藥籠修治摘要(京都大學 RB00005493,1810 年抄記寫本)轉錄 / Yakurō shūji tekiyō [Notes on Historical Materia Medica]: Transcription
 
 **v0.1.0 影像初錄・獨立校讀與人工校對待進行**
 
@@ -38,3 +38,15 @@ A Japanese manuscript on preparation and use of medicines, with a copying note d
 ## 判讀範圍
 
 第 7、8 幅保留原正文、欄首、小註及兩側葉碼，只增補有定位的欄內細記。第 7 幅的「二」可能重複歸層、疑「良」及細豎畫分類保留待辨。第 8 幅藥名旁的短豎點仍在本次轉錄範圍之外。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.1.0 收錄 11 幅的 AI 影像初錄，逐幅獨立覆核待完成。
+
+引用請使用 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.24651055)。系列入口為 [全版本 DOI](https://doi.org/10.5281/zenodo.24651054)。
+
+檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/yakuro-shuchi-shoyo-kyoto-rb00005493/releases/tag/v0.1.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->

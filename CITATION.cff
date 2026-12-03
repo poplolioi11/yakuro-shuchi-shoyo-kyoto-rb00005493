@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
   "type": "dataset",
-  "title": "《藥籠修治摘要》影像轉錄初錄",
+  "title": "藥籠修治摘要(京都大學 RB00005493,1810 年抄記寫本)轉錄 / Yakurō shūji tekiyō [Notes on Historical Materia Medica]: Transcription",
   "version": "0.1.0",
   "authors": [
     {
@@ -13,19 +13,42 @@
     }
   ],
   "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "藥學史",
+    "History of Pharmacy",
+    "本草",
+    "Materia Medica",
+    "日本寫本",
+    "Japanese Manuscripts",
     "藥籠修治摘要",
+    "Yakurō shūji tekiyō",
+    "RB00005493",
     "古籍數位化",
     "影像轉錄",
     "diplomatic transcription",
     "digital humanities",
-    "日本醫學史",
     "藥物炮製",
     "方劑史",
-    "日本寫本",
-    "history of Japanese medicine",
-    "history of pharmacy",
-    "medical manuscripts"
+    "medical manuscripts",
+    "醫學寫本",
+    "Medical prescriptions",
+    "醫方",
+    "藥學",
+    "Pharmacy",
+    "處方",
+    "Prescriptions"
   ],
   "url": "https://github.com/poplolioi11/yakuro-shuchi-shoyo-kyoto-rb00005493",
-  "date-released": "2026-11-29"
+  "date-released": "2026-11-29",
+  "doi": "10.5281/zenodo.24651055",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24651054",
+      "description": "Zenodo series DOI for all versions"
+    }
+  ]
 }
