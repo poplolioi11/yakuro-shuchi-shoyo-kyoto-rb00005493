@@ -1,27 +1,34 @@
 {
-  "title": "《藥籠修治摘要》影像轉錄初錄",
+  "title": "藥籠修治摘要(京都大學 RB00005493,1810 年抄記寫本)轉錄 / Yakurō shūji tekiyō [Notes on Historical Materia Medica]: Transcription",
   "upload_type": "dataset",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "creators": [
     {
       "name": "Chu, Chen-Yu",
       "orcid": "0009-0003-9738-6914"
     }
   ],
-  "description": "<p>京都大學富士川文庫藏製藥與方藥寫本，卷尾有 1810 年寫識。轉錄保留原書欄上標目、方名與有定位的細小註記。</p><p>A Japanese manuscript on preparation and use of medicines, with a copying note dated 1810 and image-linked transcription of the text and annotations.</p><p>京都大學富士川文庫藏和中寫本一冊，ヤ/62，卷尾 1810 年寫識。本版納入第 3–13 幅，共 11 幅，館方來源合計 14 幅。第 1–2、14 幅在本版範圍之外。</p><p>原答保留 730 個文字單位、260 筆疑讀與 27 筆缺口。本版排除館藏後加標記 4 個單位。 AI 初錄、人工未校。</p><p>京都大學說明原資料經確認保護期屆滿後才製作並公開影像。此版依館方所述日本來源條件（查核日 2026-11-29）發布該寫本的忠實文字轉錄。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。</p>",
+  "description": "<p>《藥籠修治摘要》為京都大學附屬圖書館富士川文庫藏寫本（RB00005493）。這冊富士川文庫寫本保存江戶時期的方藥口訣、方名與呼應索引，是研究日本藥學史及藥物知識如何抄錄、分類和流傳的史料。 AI 輔助覆核館方 14 幅，提供 437 個可回圖定位的分層單元、閱讀及原貌 TXT、JSON、TEI P5 和原書標記索引。疑讀標明原位，未經專家審定。</p><p>Yakurō shūji tekiyō [Notes on Historical Materia Medica] is held by the Fujikawa Collection of Kyoto University Library (RB00005493). This Edo-period Japanese manuscript preserves pharmaceutical mnemonics, historical names and tables. It supports research into the history of pharmacy and the organisation of medical knowledge. This AI-assisted edition covers all 14 source images with 437 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.</p>",
   "keywords": [
-    "藥籠修治摘要",
-    "古籍數位化",
-    "影像轉錄",
-    "diplomatic transcription",
-    "digital humanities",
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
-    "藥物炮製",
-    "方劑史",
-    "日本寫本",
-    "history of Japanese medicine",
-    "history of pharmacy",
-    "medical manuscripts"
+    "History of Japanese Medicine",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
+    "藥學史",
+    "History of Pharmacy",
+    "方藥口訣",
+    "Medical Mnemonics",
+    "歷史藥物學",
+    "Historical Materia Medica",
+    "藥籠修治摘要",
+    "Yakurō shūji tekiyō",
+    "RB00005493"
   ],
   "related_identifiers": [
     {
@@ -30,7 +37,12 @@
       "relation": "isDerivedFrom"
     },
     {
-      "identifier": "https://github.com/poplolioi11/yakuro-shuchi-shoyo-kyoto-rb00005493/releases/tag/v0.1.0",
+      "identifier": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005493/manifest.json",
+      "scheme": "url",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24812762",
       "scheme": "url",
       "relation": "isIdenticalTo"
     }

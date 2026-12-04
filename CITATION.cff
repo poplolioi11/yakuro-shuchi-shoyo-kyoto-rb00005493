@@ -1,54 +1,56 @@
 {
-  "cff-version": "1.2.0",
-  "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
-  "type": "dataset",
-  "title": "藥籠修治摘要(京都大學 RB00005493,1810 年抄記寫本)轉錄 / Yakurō shūji tekiyō [Notes on Historical Materia Medica]: Transcription",
-  "version": "0.1.0",
+  "abstract": "Yakurō shūji tekiyō [Notes on Historical Materia Medica] is held by the Fujikawa Collection of Kyoto University Library (RB00005493). This Edo-period Japanese manuscript preserves pharmaceutical mnemonics, historical names and tables. It supports research into the history of pharmacy and the organisation of medical knowledge. This AI-assisted edition covers all 14 source images with 437 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
   "authors": [
     {
-      "given-names": "Chen-Yu",
       "family-names": "Chu",
+      "given-names": "Chen-Yu",
       "orcid": "https://orcid.org/0009-0003-9738-6914",
       "website": "https://github.com/poplolioi11"
     }
   ],
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812762",
   "keywords": [
     "醫學史",
     "History of Medicine",
     "日本醫學史",
     "History of Japanese Medicine",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
     "藥學史",
     "History of Pharmacy",
-    "本草",
-    "Materia Medica",
-    "日本寫本",
-    "Japanese Manuscripts",
+    "方藥口訣",
+    "Medical Mnemonics",
+    "歷史藥物學",
+    "Historical Materia Medica",
     "藥籠修治摘要",
     "Yakurō shūji tekiyō",
-    "RB00005493",
-    "古籍數位化",
-    "影像轉錄",
-    "diplomatic transcription",
-    "digital humanities",
-    "藥物炮製",
-    "方劑史",
-    "medical manuscripts",
-    "醫學寫本",
-    "Medical prescriptions",
-    "醫方",
-    "藥學",
-    "Pharmacy",
-    "處方",
-    "Prescriptions"
+    "RB00005493"
   ],
-  "url": "https://github.com/poplolioi11/yakuro-shuchi-shoyo-kyoto-rb00005493",
-  "date-released": "2026-11-29",
-  "doi": "10.5281/zenodo.24651055",
-  "identifiers": [
+  "message": "請引用版本識別碼並附原圖位置。 Cite the version DOI and source canvas.",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24651054",
-      "description": "Zenodo series DOI for all versions"
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914",
+          "website": "https://github.com/poplolioi11"
+        }
+      ],
+      "doi": "10.5281/zenodo.24651055",
+      "title": "《藥籠修治摘要》影像轉錄初錄",
+      "type": "data",
+      "version": "0.1.0"
     }
-  ]
+  ],
+  "repository-code": "https://github.com/poplolioi11/yakuro-shuchi-shoyo-kyoto-rb00005493",
+  "title": "藥籠修治摘要(京都大學 RB00005493,1810 年抄記寫本)轉錄 / Yakurō shūji tekiyō [Notes on Historical Materia Medica]: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812762",
+  "version": "0.2.0"
 }
