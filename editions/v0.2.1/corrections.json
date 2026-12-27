@@ -1,0 +1,106 @@
+{
+  "title": "藥籠修治摘要",
+  "series": "10.5281/zenodo.24651054",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812762",
+  "source_zip_sha256": "2566ee47c294adea5aaffbc8e4b44d5d115da6ae7475ed86d9b501364c9685e5",
+  "source_document_sha256": "c2e997095e4ea7014371dfa1f4b28a0309615c60f24effb8c1d6b20eb2202aa7",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "45027f3c8171ae1bd309d154e33d54d6ff6c5351583b19fd8f0cce742d394287",
+      "page": 10,
+      "unit": "p010-c015",
+      "position": {
+        "old": [
+          2,
+          3
+        ],
+        "new": [
+          2,
+          3
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "微",
+      "after": "後",
+      "alternative": null,
+      "evidence": "下與桃間，彳右上有絞折，下有夂的分筆，合後。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "45027f3c8171ae1bd309d154e33d54d6ff6c5351583b19fd8f0cce742d394287",
+      "page": 10,
+      "unit": "p010-c015",
+      "position": {
+        "old": [
+          7,
+          8
+        ],
+        "new": [
+          7,
+          8
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "味",
+      "after": "赤",
+      "alternative": null,
+      "evidence": "芍下字上部作土，下部中鉤兩側分點，無口旁。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C003",
+      "source_image_sha256": "91a25b31711ebb0baff900fc714b8949f70a62eff24fa2f9e18ab2aa97099422",
+      "page": 11,
+      "unit": "p011-c021",
+      "position": {
+        "old": [
+          11,
+          12
+        ],
+        "new": [
+          11,
+          12
+        ]
+      },
+      "decision": "待核，保留前版",
+      "kind": "待核",
+      "before": "芥",
+      "after": "芥",
+      "alternative": "并",
+      "evidence": "前下的下部近开，上有一個回圈，不能確認是并的兩點。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C004",
+      "source_image_sha256": "91a25b31711ebb0baff900fc714b8949f70a62eff24fa2f9e18ab2aa97099422",
+      "page": 11,
+      "unit": "p011-c032",
+      "position": {
+        "old": [
+          6,
+          7
+        ],
+        "new": [
+          6,
+          7
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "薢",
+      "after": "蘚",
+      "alternative": null,
+      "evidence": "薏下艸頭，左下短點、右部數橫中豎下伸，可辨鮮形。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}
